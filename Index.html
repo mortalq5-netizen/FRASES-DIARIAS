@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frases Viral Pro</title>
+
+<!-- Espaço AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=SEU-CODIGO"
+crossorigin="anonymous"></script>
+
+<style>
+body{
+font-family:Arial;
+background:#f4f4f4;
+margin:0;
+text-align:center;
+}
+
+header{
+background:#111;
+color:white;
+padding:20px;
+font-size:28px;
+}
+
+.container{
+padding:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+max-width:400px;
+margin:auto;
+border-radius:15px;
+box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+
+button,select{
+padding:12px;
+margin:8px;
+border:none;
+border-radius:8px;
+font-size:16px;
+}
+
+button{
+background:#0d6efd;
+color:white;
+cursor:pointer;
+}
+
+.ad{
+background:#ddd;
+padding:20px;
+margin:20px auto;
+max-width:400px;
+border-radius:10px;
+}
+
+footer{
+background:#111;
+color:white;
+padding:15px;
+margin-top:30px;
+}
+</style>
+</head>
+<body>
+
+<header>🔥 Frases Viral Pro</header>
+
+<div class="container">
+
+<div class="ad">
+💸 Espaço para anúncio
+</div>
+
+<select id="categoria">
+<option value="motivacao">Motivação</option>
+<option value="indireta">Indireta</option>
+<option value="patrao">Patrão</option>
+</select>
+
+<div class="card">
+<p id="frase">Clique em nova frase</p>
+<button onclick="novaFrase()">Nova frase</button>
+<button onclick="copiar()">Copiar</button>
+</div>
+
+</div>
+
+<footer>
+Frases Viral Pro © 2026
+</footer>
+
+<script>
+const frases = {
+motivacao:[
+"Quem planta esforço colhe resultado.",
+"Persistência vence talento.",
+"Seu foco define seu futuro.",
+"Cada dia é uma chance nova.",
+"Nunca pare no meio."
+],
+
+indireta:[
+"O silêncio responde muito.",
+"Nem todo sorriso é verdade.",
+"Alguns perdem por excesso de ego.",
+"Quem muito fala pouco faz.",
+"Nem todos merecem explicação."
+],
+
+patrao:[
+"Patrão pensa diferente.",
+"Quem sonha alto incomoda.",
+"Luxo é liberdade.",
+"Vença em silêncio.",
+"Resultado fala."
+]
+};
+
+function novaFrase(){
+let categoria = document.getElementById("categoria").value;
+let lista = frases[categoria];
+let sorteio = Math.floor(Math.random()*lista.length);
+document.getElementById("frase").innerText = lista[sorteio];
+}
+
+function copiar(){
+let texto = document.getElementById("frase").innerText;
+navigator.clipboard.writeText(texto);
+alert("Frase copiada!");
+}
+</script>
+
+</body>
+</html>
